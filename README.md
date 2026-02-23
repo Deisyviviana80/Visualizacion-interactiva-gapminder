@@ -1,6 +1,6 @@
-# 🌍 Visualización Interactiva del Mundo — Gapminder con Plotly
+# 🌍 Visualización Interactiva del Mundo - Gapminder con Plotly
 
-> ⚠️ **Nota:** Este proyecto fue desarrollado como un **ejercicio de aprendizaje** para practicar visualización de datos interactiva con Plotly. El dataset Gapminder es ampliamente conocido en la comunidad de datos, por lo que el valor aquí está en la exploración de las herramientas y no en la originalidad de los datos.
+Este proyecto fue desarrollado como un **ejercicio de aprendizaje** para practicar visualización de datos interactiva con Plotly. El dataset Gapminder es ampliamente conocido en la comunidad de datos, por lo que el valor aquí está en la exploración de las herramientas y no en la originalidad de los datos.
 
 ---
 
